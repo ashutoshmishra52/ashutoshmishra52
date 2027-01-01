@@ -1,74 +1,30 @@
-## 👋 Hi, I'm Ashutosh Mishra
+# Ashutosh Mishra
 
-🚀 AI Developer | Full-Stack Developer | CTO @ Ottox  
-💡 Building real-world products, startups & scalable platforms  
+I'm a freelance developer in Purnia, Bihar, building cross-platform desktop apps with Electron.js. I've worked remotely with clients since 2024, and I also build crypto wallets and websites.
 
----
+## What I build
 
-## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashutoshmishra.52)
-[![Telegram](https://img.shields.io/badge/Telegram-%2300A9E0.svg?logo=Telegram&logoColor=white)](https://t.me/ccodewithashutoshmishra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/ashutosh-mishra-dev/)
+- Desktop apps that run on **macOS, Windows, and Linux**
+- Blockchain applications and crypto wallets
+- Websites and web apps, including sites for local businesses through [Seemanchal Web Studio](https://seemanchalwebstudio.com/)
 
----
+## Selected work
 
-## 💻 Tech Stack
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React%20Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+- **Cross-platform crypto wallet**: Built for a client to run on Windows, Linux, and macOS.
+- **[ZyraWallet](https://apps.apple.com/us/app/zyrawallet/id6775404555)**: A multi-chain crypto wallet I built for a client, available on the App Store.
+- **[My apps on the App Store](https://apps.apple.com/in/developer/ashutosh-mishra/id6808889162)**: Solight IDE, OpenBQ, and CloudPlus.
+- **[Seemanchal Cars](https://seemanchal-cars.vercel.app)**: A used-car dealer site with a 3D showroom and an admin panel, built with Next.js, TypeScript, Neon Postgres, Vercel Blob, and three.js. [Source code](https://github.com/ashutoshmishra52/seemanchal-cars)
+- **[BitForensics](https://github.com/ashutoshmishra52/bitforensics)**: An offline Bitcoin transaction analysis tool for Windows, macOS, and Linux, built for Smart India Hackathon 2026.
+- **[Purnea Electrician](https://purneaelectrician.in)**: A website for a local business client.
 
----
+## Stack
 
-## 📈 GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=ashutoshmishra52&theme=radical&hide_border=true)
+Electron.js · JavaScript · TypeScript · React · Next.js · Node.js · Python · FastAPI · PostgreSQL · Flutter
 
----
+## How to work with me
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashutoshmishra52&show_icons=true&theme=radical&count_private=true&include_all_commits=true)
+I take on projects for a fixed price in USD, agreed before work starts. Send me a short description of what you want to build, which platforms it needs to support, and when you need it.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashutoshmishra52&layout=donut&theme=radical&langs_count=10)
+If you're hiring, I'm happy to talk about developer roles. I'm currently a BCA student at Vidya Vihar Institute of Technology (AKU), and my course runs until April 2027.
 
----
-
-## ✨ GitHub Profile Summary
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashutoshmishra52&theme=radical)
-
----
-
-## 🏆 GitHub Trophies
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ashutoshmishra52&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-## 📌 Featured Projects
-- 🔗 **Portfolio Website**  
-  https://ashutoshkrmishra.vercel.app  
-
-- 🔗 **Codiny – Competitive Coding Platform**  
-  https://codiny.codewithrandom.com  
-
-- 🔗 **Ottox – Startup Website**  
-  https://www.ottox.in  
-
-- 🔗 **Aetheris – AI Chatbot**  
-  https://www.codewithashutoshmishra.com  
-
----
-
-### 🧠 About Me
-- 🔥 Passionate about AI, Web, IoT & Startups  
-- 🧪 Love building real products, not just demos  
-- 📈 Focused on consistency, learning & execution  
-
----
-
-> 🚀 *“Build daily. Improve relentlessly.”*
-
-<!-- Proudly crafted with ❤️ by Ashutosh Mishra -->
+[seemanchalwebstudio@gmail.com](mailto:seemanchalwebstudio@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ashutosh-mishra-dev)
