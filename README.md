@@ -1,6 +1,6 @@
 # Ashutosh Mishra
 
-I'm a freelance developer in Purnia, Bihar, building cross-platform desktop apps with Electron.js. I've worked remotely with clients since 2024, and I also build crypto wallets and websites.
+I'm a freelance macOS and cross-platform desktop app developer from Purnia, Bihar. I build with Electron.js and ship apps to the Mac App Store, and I've worked remotely with clients since 2024. I also build crypto wallets and websites.
 
 ## What I build
 
@@ -11,8 +11,10 @@ I'm a freelance developer in Purnia, Bihar, building cross-platform desktop apps
 ## Selected work
 
 - **Cross-platform crypto wallet**: Built for a client to run on Windows, Linux, and macOS.
-- **[ZyraWallet](https://apps.apple.com/us/app/zyrawallet/id6775404555)**: A multi-chain crypto wallet I built for a client, available on the App Store.
-- **[My apps on the App Store](https://apps.apple.com/in/developer/ashutosh-mishra/id6808889162)**: Solight IDE, OpenBQ, and CloudPlus.
+- **[ZyraWallet](https://apps.apple.com/us/app/zyrawallet/id6775404555)**: A multi-chain crypto wallet for macOS that I built for a client.
+- **[Solight IDE](https://apps.apple.com/in/app/solight-ide/id6827833327)**: A macOS IDE for Solidity built around Foundry.
+- **[OpenBQ](https://apps.apple.com/in/app/openbq/id6820916669)**: A macOS app for market data, with delayed US equity and ETF prices.
+- **[CloudPlus Console](https://apps.apple.com/in/app/cloudplus-console/id6809267659)**: A macOS desktop client for day-to-day cloud operations.
 - **[Seemanchal Cars](https://seemanchal-cars.vercel.app)**: A used-car dealer site with a 3D showroom and an admin panel, built with Next.js, TypeScript, Neon Postgres, Vercel Blob, and three.js. [Source code](https://github.com/ashutoshmishra52/seemanchal-cars)
 - **[BitForensics](https://github.com/ashutoshmishra52/bitforensics)**: An offline Bitcoin transaction analysis tool for Windows, macOS, and Linux, built for Smart India Hackathon 2026.
 - **[Purnea Electrician](https://purneaelectrician.in)**: A website for a local business client.
